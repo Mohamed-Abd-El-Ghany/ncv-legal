@@ -23,7 +23,7 @@
 
     <article class="card" dir="ltr">
       <h1>Privacy Policy</h1>
-      <p class="muted">Last updated: November 20, 2026 · Operator: NCV — Resume Platform</p>
+      <p class="muted">Last updated: December 3, 2026 · Operator: NCV — Resume Platform</p>
 
       <h2>1. Introduction</h2>
       <p>This Privacy Policy explains what information NCV ("we", "the app") collects, how we use it, who we share it with, and the choices you have. It applies to the NCV mobile apps for iOS and Android.</p>
@@ -73,14 +73,55 @@
       </ul>
       <p>We do not sell your personal information, and we do not use your data, including Gmail data or interview images, for advertising.</p>
 
-      <h2>4. Use of Google user data (Limited Use)</h2>
-      <p>NCV's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+      <h2>4. Google user data</h2>
+      <p>This section applies only if you connect your Google account for automatic job applications. NCV requests a single scope: <code>https://www.googleapis.com/auth/gmail.send</code>.</p>
+
+      <h3>Data accessed</h3>
       <ul>
-        <li>Gmail access is used only to send the application emails the user turned on in the app.</li>
-        <li>We do not transfer Google user data to others except as needed to provide this feature, to comply with the law, or as part of a merger or acquisition with notice to the user.</li>
-        <li>We do not use Google user data for advertising, and we do not sell it.</li>
-        <li>No person reads Google user data unless the user asks us to for support, it is needed for security, or the law requires it.</li>
-        <li>Google user data is not used to train AI models.</li>
+        <li>Your Google account email address (your Gmail address), received when you connect.</li>
+        <li>An OAuth access/refresh token that lets NCV send email from your Gmail address.</li>
+        <li>NCV does <strong>not</strong> access, read, list, search, modify or delete any email, contact, attachment, label or other content in your Gmail account. The gmail.send scope does not allow it.</li>
+        <li>NCV does not create or keep any aggregated or anonymized data derived from Google user data.</li>
+      </ul>
+
+      <h3>Data use</h3>
+      <ul>
+        <li>The token is used only to send the job application emails that you turned on in the app, from your own Gmail address, to employers whose public job postings you chose to apply to, with your CV attached.</li>
+        <li>Your Gmail address is shown in the app as the connected account, is used as the sender address, and may be written as your contact email inside the application letter.</li>
+        <li>Each email is sent by you, one application at a time, to an employer that published the address for job applications. NCV is not used for marketing, bulk, unsolicited (cold) or promotional email.</li>
+      </ul>
+
+      <h3>Data sharing</h3>
+      <ul>
+        <li><strong>Employers you apply to</strong> receive the application email from your Gmail address.</li>
+        <li><strong>Supabase</strong> (our hosting provider) stores the encrypted token and your Gmail address on our behalf.</li>
+        <li><strong>OpenAI</strong>: when your CV has no contact email, your Gmail address is included, as your contact detail, in the request that writes the application letter. OpenAI processes it only to return the letter and does not use API data to train its models. The token is never sent to any AI provider.</li>
+        <li>We do not sell Google user data and do not share it with advertisers, data brokers or any other party, except as required by law or as part of a merger or acquisition with notice to you.</li>
+      </ul>
+
+      <h3>Data protection</h3>
+      <ul>
+        <li>The token is encrypted with AES-256-GCM before it is stored; the encryption key is kept in a separate server secret.</li>
+        <li>The token is only decrypted on our server at the moment of sending, and is never sent to the app or shown to anyone.</li>
+        <li>All data is encrypted in transit (TLS). Database access is restricted per user by row-level security.</li>
+        <li>No person reads Google user data unless you ask us to for support, it is needed for security, or the law requires it.</li>
+      </ul>
+
+      <h3>Data retention and deletion</h3>
+      <ul>
+        <li>The token and your Gmail address are kept only while Gmail is connected.</li>
+        <li>When you tap "Disconnect Gmail" in the app, NCV revokes its access with Google and deletes the token and the Gmail address from our servers immediately.</li>
+        <li>If you remove NCV's access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, the token stops working and is deleted at the next send attempt.</li>
+        <li>When you delete your NCV account (Account → Delete Account), the token, your Gmail address and the log of sent applications are deleted.</li>
+        <li>You can also ask us to delete this data at any time by email at <a href="mailto:appncv@gmail.com">appncv@gmail.com</a>.</li>
+      </ul>
+
+      <h3>Limited Use</h3>
+      <p>NCV's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+      <ul>
+        <li>Google user data is used only to provide the user-facing feature described above.</li>
+        <li>Google user data is not used for advertising, including targeted or personalized advertising, and is not used for credit, lending or any similar purpose.</li>
+        <li>Google user data is not used to develop, improve or train any AI or machine learning model, and is not transferred to any third-party AI service that uses it to train models.</li>
       </ul>
 
       <h2>5. Who we share data with</h2>
@@ -127,7 +168,7 @@
 
     <article class="card" id="ar" dir="rtl" lang="ar">
       <h1>سياسة الخصوصية</h1>
-      <p class="muted">آخر تحديث: 20 نوفمبر 2026 · في حال الاختلاف تُعتمد النسخة الإنجليزية أعلاه.</p>
+      <p class="muted">آخر تحديث: 3 ديسمبر 2026 · في حال الاختلاف تُعتمد النسخة الإنجليزية أعلاه.</p>
 
       <h2>١. ما نجمعه</h2>
       <ul>
@@ -144,7 +185,14 @@
       <p>لتقديم ميزات التطبيق، وتشغيل التقديم التلقائي الذي فعّلته، وإدارة حسابك واشتراكك، وإرسال الإشعارات التي سمحت بها، وحماية التطبيق. لا نبيع بياناتك، ولا نستخدمها في الإعلانات، ومنها بيانات Gmail ولقطات المقابلة.</p>
 
       <h2>٣. بيانات Google</h2>
-      <p>استخدامنا للمعلومات التي نستلمها من واجهات Google يلتزم بسياسة بيانات مستخدمي خدمات Google API، ومنها متطلبات الاستخدام المحدود (Limited Use). لا نستخدم بيانات Google إلا لإرسال طلبات التوظيف التي فعّلتها، ولا نبيعها، ولا نستخدمها في الإعلانات أو في تدريب نماذج الذكاء الاصطناعي.</p>
+      <ul>
+        <li><strong>ما نصل إليه:</strong> عنوان Gmail الخاص بك، ومفتاح وصول يسمح بالإرسال فقط. لا نصل لأي إيميل أو جهة اتصال أو مرفق في بريدك، ولا ننشئ بيانات مجمّعة منها.</li>
+        <li><strong>كيف نستخدمها:</strong> لإرسال طلبات التوظيف التي فعّلتها فقط، من إيميلك، إلى جهات نشرت إيميلها للتوظيف. لا نرسل إيميلات تسويقية أو جماعية أو غير مطلوبة.</li>
+        <li><strong>مع من تُشارك:</strong> الجهة التي تقدّم لها تستلم الإيميل، وSupabase يخزّن المفتاح مشفّراً. إذا لم تكن في سيرتك إيميل، يُرسل عنوان Gmail لـ OpenAI ليُكتب كوسيلة تواصل في خطاب التقديم فقط، وOpenAI لا تدرّب نماذجها عليه. المفتاح لا يُرسل لأي مزوّد ذكاء اصطناعي.</li>
+        <li><strong>الحماية:</strong> المفتاح مشفّر بـ AES-256-GCM، ولا يُفك إلا على السيرفر لحظة الإرسال، ولا يصل للتطبيق.</li>
+        <li><strong>الاحتفاظ والحذف:</strong> عند «فصل Gmail» نلغي الصلاحية لدى Google ونحذف المفتاح والعنوان فوراً. وعند حذف الحساب تُحذف كلها مع سجل التقديمات. وتقدر تطلب الحذف على appncv@gmail.com.</li>
+      </ul>
+      <p>استخدامنا للمعلومات التي نستلمها من واجهات Google ونقلها يلتزم بسياسة بيانات مستخدمي خدمات Google API، ومنها متطلبات الاستخدام المحدود (Limited Use). لا نبيع بيانات Google، ولا نستخدمها في الإعلانات أو الإقراض، ولا في تطوير أو تدريب أي نموذج ذكاء اصطناعي.</p>
 
       <h2>٤. مع من نشاركها</h2>
       <p>Supabase (قاعدة البيانات والتخزين)، وOpenAI وAnthropic (الذكاء الاصطناعي)، وGoogle (إرسال Gmail والإشعارات)، وApple (الاشتراكات)، وAppsFlyer (قياس مصدر التثبيت)، والجهات التي تقدّم لها (تستلم إيميلك وسيرتك)، والجهات الرسمية عند طلب القانون.</p>
