@@ -55,7 +55,8 @@
       </ul>
 
       <h3>E. Automatic applications data</h3>
-      <p>To apply for you, we keep your CV (Arabic and English PDF versions) in private storage that only your account can access, the settings you chose (field, number of applications per day, language), the jobs our search found for you (company, job title, and the public email and link from the job posting), and a log of every application sent.</p>
+      <p>To apply for you, we keep your CV (Arabic and English PDF versions) in private storage that only your account can access, the settings you chose (field, number of applications per day, language), the jobs our search found for you (company, job title, and the public email or application page from the job posting), the extra details you choose to give for application forms (for example nationality, city, notice period or expected salary), and a log of every application: how it was made, the details filled in, and the employer site's confirmation.</p>
+      <p>When a job takes applications only through a form on its own page (the employer's careers site or its recruitment system), an automated browser fills that form for you with your CV details and the extra details above, uploads your CV and submits it. It never creates accounts, signs in or pays on your behalf, and never uses your Gmail access.</p>
 
       <h3>F. Purchases</h3>
       <p>Subscriptions are bought through Apple's App Store. We receive confirmation of your subscription (plan and dates) to unlock its features. We never receive or store your card or payment details.</p>
@@ -132,7 +133,8 @@
         <li><strong>Google</strong>: Gmail sending (only if you connect it) and Firebase Cloud Messaging for notifications.</li>
         <li><strong>Apple</strong>: subscription purchases.</li>
         <li><strong>AppsFlyer</strong>: to measure where app installs come from.</li>
-        <li><strong>Employers you apply to</strong>: when you send an application, or automatic applications send one for you, the recipient receives your email and CV.</li>
+        <li><strong>Browser Use</strong>: the automated browser service that fills job application forms on employers' sites for automatic applications. It receives the job page, your CV file and the details needed for the form, only to submit that application.</li>
+        <li><strong>Employers you apply to</strong>: when you send an application, or automatic applications send one for you (by email or through the employer's application form), the employer receives your details and CV.</li>
         <li><strong>Legal requirements</strong>: when required by law or a valid court order.</li>
       </ul>
 
@@ -176,7 +178,7 @@
         <li><strong>بيانات السيرة الذاتية:</strong> كل ما تكتبه في سيرتك أو ترفعه، ومجالك والوظيفة المستهدفة ومستوى خبرتك.</li>
         <li><strong>المقابلة الحية (الاشتراك الأسطوري):</strong> نستخدم الكاميرا والمايك أثناء المقابلة فقط. صوتك يُرسل مباشرة لمزوّد الذكاء الاصطناعي حتى يحاورك المحاور، ويُكتب نص المحادثة لتقريرك. نأخذ لقطات قليلة من الكاميرا لتقييم لغة الجسد والجلسة والمظهر المهني، وتُحذف بعد إعداد التقرير. لا نسجّل فيديو ولا نحتفظ به، ولا نعلّق على الملامح أو العمر أو الجنس أو البشرة أو الوزن.</li>
         <li><strong>Gmail (التقديم التلقائي، الاشتراك الأسطوري):</strong> نطلب صلاحية واحدة فقط هي «إرسال الإيميل نيابة عنك»، ونستخدمها فقط لإرسال طلبات التوظيف التي فعّلتها، من إيميلك ومعها سيرتك. لا نستطيع قراءة بريدك أو البحث فيه أو حذفه أو تعديله. مفتاح الوصول محفوظ مشفّراً، وكل إيميل يُرسل يظهر لك في التطبيق. تقدر توقف الخدمة أو تفصل Gmail من التطبيق، أو تلغي الصلاحية من <a href="https://myaccount.google.com/permissions">حساب Google</a>.</li>
-        <li><strong>بيانات التقديم التلقائي:</strong> سيرتك بالعربي والإنجليزي في تخزين خاص بحسابك، وإعداداتك، والوظائف التي وجدها البحث، وسجل كل تقديم.</li>
+        <li><strong>بيانات التقديم التلقائي:</strong> سيرتك بالعربي والإنجليزي في تخزين خاص بحسابك، وإعداداتك، والبيانات الإضافية التي تختار كتابتها لنماذج التقديم (مثل الجنسية والمدينة وموعد البدء والراتب المتوقع)، والوظائف التي وجدها البحث، وسجل كل تقديم بطريقته والبيانات التي عُبّئت ورد موقع الجهة. عندما لا تقبل الوظيفة التقديم إلا من نموذج في موقعها، يعبّئ متصفح آلي النموذج ببياناتك ويرفع سيرتك ويرسله، ولا ينشئ حسابات ولا يسجّل الدخول ولا يدفع نيابة عنك، ولا يستخدم صلاحية Gmail.</li>
         <li><strong>المشتريات:</strong> الاشتراك عبر App Store، ونستلم تأكيد الاشتراك فقط، ولا نستلم بيانات البطاقة.</li>
         <li><strong>بيانات الاستخدام والجهاز:</strong> الإعدادات، والميزات المستخدمة لحساب الحدود اليومية، ونوع الجهاز والنظام، ورمز الإشعارات، ومصدر تثبيت التطبيق.</li>
       </ul>
@@ -195,7 +197,7 @@
       <p>استخدامنا للمعلومات التي نستلمها من واجهات Google ونقلها يلتزم بسياسة بيانات مستخدمي خدمات Google API، ومنها متطلبات الاستخدام المحدود (Limited Use). لا نبيع بيانات Google، ولا نستخدمها في الإعلانات أو الإقراض، ولا في تطوير أو تدريب أي نموذج ذكاء اصطناعي.</p>
 
       <h2>٤. مع من نشاركها</h2>
-      <p>Supabase (قاعدة البيانات والتخزين)، وOpenAI وAnthropic (الذكاء الاصطناعي)، وGoogle (إرسال Gmail والإشعارات)، وApple (الاشتراكات)، وAppsFlyer (قياس مصدر التثبيت)، والجهات التي تقدّم لها (تستلم إيميلك وسيرتك)، والجهات الرسمية عند طلب القانون.</p>
+      <p>Supabase (قاعدة البيانات والتخزين)، وOpenAI وAnthropic (الذكاء الاصطناعي)، وGoogle (إرسال Gmail والإشعارات)، وApple (الاشتراكات)، وAppsFlyer (قياس مصدر التثبيت)، وBrowser Use (المتصفح الآلي الذي يعبّئ نماذج التقديم في مواقع الجهات، ويستلم صفحة الوظيفة وسيرتك وبيانات النموذج فقط)، والجهات التي تقدّم لها (تستلم بياناتك وسيرتك بالإيميل أو من نموذج موقعها)، والجهات الرسمية عند طلب القانون.</p>
 
       <h2>٥. مدة الاحتفاظ وحقوقك</h2>
       <p>نحتفظ ببياناتك حتى تحذفها أو تحذف حسابك. لقطات المقابلة تُحذف فور إعداد التقرير. تقدر تعدّل بياناتك، وتصدّر سيرتك PDF، وتوقف التقديم التلقائي، وتحذف حسابك من الحساب ← حذف الحساب.</p>
